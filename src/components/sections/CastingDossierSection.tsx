@@ -110,8 +110,8 @@ export function CastingDossierSection() {
                 </p>
                 <p>
                   Before I even understood what modelling was, my father encouraged me to explore it.
-                  Later, Yan Senior introduced me to the possibility of becoming a model and
-                  recommended AURAXFASHION. With Sree Anna&apos;s guidance, I began to understand the
+                  Later, my senior introduced me to the possibility of becoming a model and
+                  recommended AURAXFASHION. With Sree Sir&apos;s guidance, I began to understand the
                   world of modelling and what it could mean for me.
                 </p>
                 <p>
