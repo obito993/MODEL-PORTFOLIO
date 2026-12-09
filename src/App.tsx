@@ -3,6 +3,7 @@ import { CustomCursor } from '@/components/CustomCursor';
 import { Navbar } from '@/components/Navbar';
 import { Lightbox } from '@/components/Lightbox';
 import { AwakeningHero } from '@/components/sections/AwakeningHero';
+import { CastingDossierSection } from '@/components/sections/CastingDossierSection';
 import { EditorialChapters } from '@/components/sections/EditorialChapters';
 import { CreatorAndCommercial } from '@/components/sections/CreatorAndCommercial';
 import { DossierAndFinalFrame } from '@/components/sections/DossierAndFinalFrame';
@@ -24,6 +25,7 @@ export function App() {
       <Navbar />
       <main>
         <AwakeningHero />
+        <CastingDossierSection />
         <Suspense fallback={<div className="h-[62vh] bg-[#070708]" />}>
           <InfiniteGallery
             onOpenLightbox={(images, index) => setLightboxState({ images, index })}

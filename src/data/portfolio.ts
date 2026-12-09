@@ -30,14 +30,14 @@ export interface VideoAsset {
 
 export const CHAPTERS = [
   { id: 'awakening', num: '01', title: 'The Awakening' },
-  { id: 'infinite-gallery', num: '02', title: 'The Infinite Gallery' },
-  { id: 'red-dimension', num: '03', title: 'The Red Dimension' },
-  { id: 'studio', num: '04', title: 'The Studio' },
-  { id: 'landscape', num: '05', title: 'Beyond the Landscape' },
-  { id: 'street-identity', num: '06', title: 'Street Identity' },
-  { id: 'creator-universe', num: '07', title: 'The Creator Universe' },
-  { id: 'commercial-vida', num: '08', title: 'Commercial Appearances' },
-  { id: 'casting-dossier', num: '09', title: 'The Casting Dossier' },
+  { id: 'casting-dossier', num: '02', title: 'Casting Dossier — About Me' },
+  { id: 'infinite-gallery', num: '03', title: 'The Infinite Gallery' },
+  { id: 'red-dimension', num: '04', title: 'The Red Dimension' },
+  { id: 'studio', num: '05', title: 'The Studio' },
+  { id: 'landscape', num: '06', title: 'Outdoor Lobby' },
+  { id: 'street-identity', num: '07', title: 'Street Identity' },
+  { id: 'creator-universe', num: '08', title: 'Creator Lobby' },
+  { id: 'commercial-vida', num: '09', title: 'Commercial / VIDA' },
   { id: 'final-frame', num: '10', title: 'The Final Frame' },
 ] as const;
 

@@ -3,7 +3,6 @@ import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { ArrowUpRight } from 'lucide-react';
 import Magnet from '@/components/Magnet';
-import { ModelProfile } from '@/components/ModelProfile';
 import { ConnectSection } from '@/components/sections/ConnectSection';
 import { SOCIAL_AND_BOOKING } from '@/data/portfolio';
 
@@ -49,25 +48,6 @@ export function DossierAndFinalFrame() {
 
   return (
     <div ref={containerRef}>
-      {/* 09. THE CASTING DOSSIER */}
-      <section
-        id="casting-dossier"
-        className="py-24 md:py-36 bg-[#070708] border-t border-[#242429]"
-      >
-        <div className="max-w-[1440px] mx-auto px-6 md:px-10">
-          <div className="mb-14">
-            <span className="font-mono text-xs tracking-[0.28em] uppercase text-[#6B6B73]">
-              09 / 10 &bull; Model Profile
-            </span>
-            <h2 className="font-display text-4xl md:text-6xl text-[#F5F4F0] mt-2">
-              The Casting Dossier
-            </h2>
-          </div>
-
-          <ModelProfile />
-        </div>
-      </section>
-
       {/* 10. THE FINAL FRAME */}
       <footer
         id="final-frame"
