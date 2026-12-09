@@ -6,6 +6,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 const VERIFIED_PROFILE = [
   { label: 'Agency', value: 'AURAXFASHION' },
+  { label: 'Age', value: '19' },
   { label: 'Categories', value: 'Runway · Editorial · Commercial' },
   { label: 'Height', value: '5\'4"' },
   { label: 'Waist', value: '26 in' },
